@@ -1,0 +1,13 @@
+C:\Users\rober\OneDrive\Desktop\sistema de inventario de zapatos 1B\vistas\bin\Debug\vistas.exe.config
+C:\Users\rober\OneDrive\Desktop\sistema de inventario de zapatos 1B\vistas\bin\Debug\vistas.exe
+C:\Users\rober\OneDrive\Desktop\sistema de inventario de zapatos 1B\vistas\bin\Debug\vistas.pdb
+C:\Users\rober\OneDrive\Desktop\sistema de inventario de zapatos 1B\vistas\bin\Debug\modelos.dll
+C:\Users\rober\OneDrive\Desktop\sistema de inventario de zapatos 1B\vistas\bin\Debug\modelos.pdb
+C:\Users\rober\OneDrive\Desktop\sistema de inventario de zapatos 1B\vistas\obj\Debug\vistas.csproj.AssemblyReference.cache
+C:\Users\rober\OneDrive\Desktop\sistema de inventario de zapatos 1B\vistas\obj\Debug\vistas.Properties.Resources.resources
+C:\Users\rober\OneDrive\Desktop\sistema de inventario de zapatos 1B\vistas\obj\Debug\vistas.csproj.GenerateResource.cache
+C:\Users\rober\OneDrive\Desktop\sistema de inventario de zapatos 1B\vistas\obj\Debug\vistas.csproj.CoreCompileInputs.cache
+C:\Users\rober\OneDrive\Desktop\sistema de inventario de zapatos 1B\vistas\obj\Debug\vistas.csproj.Up2Date
+C:\Users\rober\OneDrive\Desktop\sistema de inventario de zapatos 1B\vistas\obj\Debug\vistas.exe
+C:\Users\rober\OneDrive\Desktop\sistema de inventario de zapatos 1B\vistas\obj\Debug\vistas.pdb
+C:\Users\rober\OneDrive\Desktop\sistema de inventario de zapatos 1B\vistas\obj\Debug\vistas.formulario.frmActualizar.resources

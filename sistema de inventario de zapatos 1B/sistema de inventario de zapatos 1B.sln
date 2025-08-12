@@ -1,0 +1,39 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.11.35327.3
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "modelos", "modelos", "{C76EB42C-77C0-4ABD-94DE-70C5D313D9D6}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "vistas", "vistas", "{817B0D83-8B7C-4FB4-8D43-C5815E555008}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "modelos", "modelos\modelos.csproj", "{B283A946-4598-4872-A940-45065F99E617}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "vistas", "vistas\vistas.csproj", "{330B43CF-0EB8-4A6C-8B69-BD2D0652E589}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B283A946-4598-4872-A940-45065F99E617}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B283A946-4598-4872-A940-45065F99E617}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B283A946-4598-4872-A940-45065F99E617}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B283A946-4598-4872-A940-45065F99E617}.Release|Any CPU.Build.0 = Release|Any CPU
+		{330B43CF-0EB8-4A6C-8B69-BD2D0652E589}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{330B43CF-0EB8-4A6C-8B69-BD2D0652E589}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{330B43CF-0EB8-4A6C-8B69-BD2D0652E589}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{330B43CF-0EB8-4A6C-8B69-BD2D0652E589}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{B283A946-4598-4872-A940-45065F99E617} = {C76EB42C-77C0-4ABD-94DE-70C5D313D9D6}
+		{330B43CF-0EB8-4A6C-8B69-BD2D0652E589} = {817B0D83-8B7C-4FB4-8D43-C5815E555008}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {F257A7AB-4D37-491F-BF00-C94A23E4DA6F}
+	EndGlobalSection
+EndGlobal

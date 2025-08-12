@@ -1,0 +1,6 @@
+C:\Users\rober\OneDrive\Desktop\sistema de inventario de zapatos 1B\modelos\bin\Debug\modelos.dll
+C:\Users\rober\OneDrive\Desktop\sistema de inventario de zapatos 1B\modelos\bin\Debug\modelos.pdb
+C:\Users\rober\OneDrive\Desktop\sistema de inventario de zapatos 1B\modelos\obj\Debug\modelos.csproj.AssemblyReference.cache
+C:\Users\rober\OneDrive\Desktop\sistema de inventario de zapatos 1B\modelos\obj\Debug\modelos.csproj.CoreCompileInputs.cache
+C:\Users\rober\OneDrive\Desktop\sistema de inventario de zapatos 1B\modelos\obj\Debug\modelos.dll
+C:\Users\rober\OneDrive\Desktop\sistema de inventario de zapatos 1B\modelos\obj\Debug\modelos.pdb
